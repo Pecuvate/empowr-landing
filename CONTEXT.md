@@ -49,3 +49,18 @@ netlify.toml                    Netlify config — base = "src", publish = "dist
 | `../empowr-heroes-nextjs/` | Donation platform — linked from this page |
 | `../Empowr Main Site/` | Main CIC website — linked from this page |
 | `../Empowr EELA/` | Sessions platform — linked from this page |
+
+## Cross-Workspace Flows
+
+- Content update → Deploy: design/ (edit HTML/CSS/copy) → publish/ (swap images, wire URLs) → deploy to Netlify
+
+## File Placement
+
+- HTML source → project root
+- Image assets → assets/ (when created)
+
+## Deployment
+
+- Platform: Netlify
+- Domain: start.empowrcic.org
+- Branch: master

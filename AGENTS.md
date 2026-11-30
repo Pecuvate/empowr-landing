@@ -1,33 +1,12 @@
-# CLAUDE.md
+# Empowr Landing Page
 
-> **This repository is PUBLIC** (`PecuvateOrg/empowr-start-page`).
->
-> **Devlog and memory location:** `../workspace-docs/empowr-start-page/`
->
-> `DEVLOG.md` and `memory.md` are not kept in this repo — write session entries to the path
-> above instead. See `NON-NEGOTIABLES.md` for what must never be committed here.
-
-Read `NON-NEGOTIABLES.md` before doing anything.
-
-## Routing
+Routing only. Find the task, then read its "Read first" files in order.
 
 | Task | Go to | Read | Skills |
 |---|---|---|---|
+| **Before any work here** | `.` | `NON-NEGOTIABLES.md` | — |
+| Write a DEVLOG or memory entry (this repo is public) | `../workspace-docs/empowr-start-page/` | its `DEVLOG.md` / `memory.md` | — |
 | **Design: look, colours, components** | `design-system/` | `design-system/MASTER.md` (then the Empowr brand kit it names) | — |
 | HTML/CSS edits, layout, copy, brand tokens | design/ | design/CONTEXT.md | webapp-testing |
 | Image assets, URL wiring, deployment | publish/ | publish/CONTEXT.md | webapp-testing |
-
-## Cross-Workspace Flows
-
-- Content update → Deploy: design/ (edit HTML/CSS/copy) → publish/ (swap images, wire URLs) → deploy to Netlify
-
-## File Placement
-
-- HTML source → project root
-- Image assets → assets/ (when created)
-
-## Deployment
-
-- Platform: Netlify
-- Domain: start.empowrcic.org
-- Branch: master
+| Deploy, domain, cross-repo flows, file placement | `.` | `CONTEXT.md` | — |
