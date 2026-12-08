@@ -1,5 +1,7 @@
 ---
 import '../styles/globals.css';
+// Each page's own URL on this host (ARS R4).
+const canonical = new URL(Astro.url.pathname, 'https://start.empowrcic.org').href;
 ---
 <!doctype html>
 <html lang="en">
@@ -13,6 +15,7 @@ import '../styles/globals.css';
     <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="canonical" href={canonical} />
     <meta property="og:title" content="Empowr CIC" />
     <meta property="og:description" content="Empowr CIC — roller skating classes, courses, and community programmes in Lewisham. Join Kidz Space, Sk8 Skool, and more." />
     <meta property="og:url" content="https://start.empowrcic.org" />
@@ -79,6 +82,11 @@ import '../styles/globals.css';
   <body class="font-sans text-text min-h-screen bg-blue-soft">
     <div class="max-w-[480px] mx-auto bg-white overflow-hidden sm:my-8 sm:rounded-3xl sm:shadow-lg">
       <slot />
+      <!-- SECTION: Footer (location and contact as plain text, ARS U3) -->
+      <footer class="px-6 pb-8 text-center text-xs leading-[1.7] text-text/70">
+        Empowr CIC runs roller skating sessions in Lewisham, south-east London.
+        <a href="https://empowrcic.org/contact?utm_source=empowr-landing&utm_medium=internal" class="font-bold text-blue no-underline">Contact us</a>
+      </footer>
     </div>
   </body>
 </html>
